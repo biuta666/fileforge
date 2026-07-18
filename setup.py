@@ -1,0 +1,2 @@
+from setuptools import setup
+setup(name='fileforge-cli', version='0.1.0', description='CLI', py_modules=['fileforge'], install_requires=['Pillow','PyMuPDF'], entry_points={'console_scripts': ['forge=fileforge:main']})
